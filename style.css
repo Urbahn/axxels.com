@@ -1,0 +1,36 @@
+/* Deliberately plain. Edit freely. */
+
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 18px;
+  line-height: 1.5;
+  color: #222;
+  background: #fdfdf6;
+  max-width: 640px;
+  margin: 2em auto;
+  padding: 0 1em;
+}
+
+h1, h2 {
+  font-weight: normal;
+  line-height: 1.2;
+}
+
+h1 { font-size: 2em; }
+h2 { font-size: 1.4em; margin-top: 1.5em; }
+
+a { color: #0033cc; }
+a:visited { color: #660099; }
+
+hr {
+  border: 0;
+  border-top: 1px solid #999;
+  margin: 1.5em 0;
+}
+
+img { max-width: 100%; height: auto; }
+
+.footer {
+  font-size: 0.85em;
+  color: #666;
+}
